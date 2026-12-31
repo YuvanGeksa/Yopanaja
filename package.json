@@ -1,15 +1,28 @@
 {
-  "name": "web-yopandelreyz",
+  "name": "yopanaja",
+  "version": "0.6.0",
   "private": true,
-  "version": "1.0.0",
   "type": "module",
-  "description": "Web Yopandelreyz - MVP website pembelian otomatis (QRIS) + UI Tailwind + Vercel Functions",
-  "engines": {
-    "node": ">=18"
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run typecheck && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts"
   },
   "dependencies": {
-    "axios": "^1.7.7",
-    "qrcode": "^1.5.4",
-    "mongodb": "^6.5.0"
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "qrcode": "1.5.4",
+    "lucide-react": "0.469.0"
+  },
+  "devDependencies": {
+    "vite": "6.0.7",
+    "tsx": "4.19.2",
+    "typescript": "5.7.3",
+    "@types/node": "22.10.0",
+    "@types/react": "19.0.0",
+    "@types/react-dom": "19.0.0",
+    "@types/qrcode": "1.5.5"
   }
 }
